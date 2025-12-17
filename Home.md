@@ -42,7 +42,7 @@ Use títulos de commit claros e objetivos, caso for remover ou modificar uma pá
 | Remove | Remover conteúdo | Excluir páginas obsoletas, duplicadas ou informações incorretas/desatualizadas |
 | fix | Consertos | erros de digitação, links e imagens incorretas, consertos em geral 
 | Modify | Modificar conteúdo existente | Clarificar explicações, corrigir informações, melhorar exemplos e organização do texto |
-| Chore | Manutenção | Ajustar formatação, melhorar legibilidade e organização visual |
+| Chore | Tarefas chatas | Ajustar formatação, corrigir typos, melhorar legibilidade e organização visual |
 
 Exemplos:
 
