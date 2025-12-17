@@ -1,6 +1,6 @@
 ## 🧩 Afinal, o que é wiremod?
 
-Wiremod é um addon na workshop do gmod, mantidos pelo time de desenvolvedores deles, que podem serem encontrados no discord [deles](https://github.com/wiremod)
+Wiremod é um addon na workshop do gmod, mantidos pelo time de desenvolvedores deles, que podem serem encontrados no discord [deles](https://discord.gg/H8UKY3Y)
 
 Wiremod permite o usuário criar circuitos simples e complexos, desde portas que abrem sozinhas, artilharias e carros, para computadores e espaçonaves.
 
@@ -40,12 +40,13 @@ Use títulos de commit claros e objetivos, caso for remover ou modificar uma pá
 |--------|-----|-----------|
 | Add | Adicionar conteúdo novo | Criar páginas novas na wiki, documentar componentes, conceitos ou funcionalidades que ainda não existem |
 | Remove | Remover conteúdo | Excluir páginas obsoletas, duplicadas ou informações incorretas/desatualizadas |
+| fix | Consertos | erros de digitação, links e imagens incorretas, consertos em geral 
 | Modify | Modificar conteúdo existente | Clarificar explicações, corrigir informações, melhorar exemplos e organização do texto |
-| Chore | Manutenção | Ajustar formatação, corrigir typos, melhorar legibilidade e organização visual |
+| Chore | Manutenção | Ajustar formatação, melhorar legibilidade e organização visual |
 
 Exemplos:
 
-- `Add: Adicionar página nova sobre o componente ...` // 
+- `Add: Adicionar página nova sobre o componente ...` 
 - `Remove: Remover página sobre ...`
 - `Modify: Clarificar o uso do componente ...`
 - `Chore: Consertar formatação e melhorar legibilidade na pagina do componente ...`
