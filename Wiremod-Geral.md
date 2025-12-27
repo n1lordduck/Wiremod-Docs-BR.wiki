@@ -20,6 +20,9 @@ Uma outra coisa é a página de Wiremod nos addons do menu de spawn, no canto in
 
 As próximas páginas dessa Wiki é explicando os conceitos para construir sistemas com Wiremod e explicação dos seus componentes.
 
+![Wiremod menu](https://raw.githubusercontent.com/n1lordduck/Wiremod-Docs-BR/refs/heads/main/imgs/wiremod_menu.jpg)
+![Wiremod props](https://raw.githubusercontent.com/n1lordduck/Wiremod-Docs-BR/refs/heads/main/imgs/wiremod_props_dir.jpg)
+
 # Extras
 O Wiremod é um grande addon na comunidade de Garry's Mod e diversos servidores utilizam ele, alguns outros addons são feitos para melhorar a experiência em construir com Wiremod, outros addons para linhamento de precisão da toolgun são mods mais "gerais", não exclusivos do Wiremod, mas podem ter um certo impacto positivo na construções de seus projetos, outros adicionam novos componentes diretamente no Wiremod. Apesar de que podem ser uma grande ajuda, esses mods não são necessários e são somente extras, alguns mods (como alguns de veículos) podem dar um leve suporte para Wiremod também.
 
