@@ -9,5 +9,9 @@ Esse conceito é solidificado e ficará mais fácil com o aprendizado com o Wire
 
 ## 🔨 Exemplos
 
-[WIP; ADICIONANDO IMAGENS NO DIRETÓRIO]
+Vamos dizer que temos um botão e uma luz do wire, utilizando a nossa ferramenta "wire", podemos ver que a luz contêm um input chamado "On", interpretando, significa quando que a luz estará ligada ou desligada.
+
+No wiremod, 1 e 0 representa os estados de "Ligado/Desligado" ou "Verdadeiro/Falso" ou "Encontrado", depende do que você estiver fazendo, mas no geral, é sempre ligado ou desligado.
+
+
 
